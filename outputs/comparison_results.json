@@ -1,0 +1,29 @@
+{
+  "DQN": {
+    "avg_reward": -444.96052307993205,
+    "std_reward": 17.02533699088478,
+    "best_reward": -421.01215026909904,
+    "shortages": 0.0,
+    "wastes": 24.0,
+    "renewable_pct": 53.33799011286219,
+    "avg_cost": 388.408176612854
+  },
+  "Q-Learning": {
+    "avg_reward": -154.54753427851284,
+    "std_reward": 62.73694817574465,
+    "best_reward": -76.97479486922913,
+    "shortages": 0.0,
+    "wastes": 15.6,
+    "renewable_pct": 53.33799011286219,
+    "avg_cost": 262.3858035589888
+  },
+  "Rule-Based": {
+    "avg_reward": -235.64681085014612,
+    "std_reward": 27.975606076616412,
+    "best_reward": -177.1189386313244,
+    "shortages": 2.5,
+    "wastes": 15.3,
+    "renewable_pct": 53.33799011286219,
+    "avg_cost": 281.06864725525355
+  }
+}
